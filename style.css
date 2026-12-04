@@ -262,6 +262,26 @@ nav a:hover {
     border-radius: 20px;
 }
 
+.tabela_cursos {
+    padding: 10px 8%;
+}
+
 .tabela_cursos h2 {
     font-size: 28px;
+}
+
+.tabela_cursos h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 6px;
+
+    background-color: #06d2e0;
+    border-radius: 10px;
+    margin-top: 1px;
+    margin-bottom: 8px;
+}
+
+.tabela_cursos thead {
+    background-color: #04b387;
 }
