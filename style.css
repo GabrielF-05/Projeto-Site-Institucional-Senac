@@ -234,6 +234,10 @@ nav a:hover {
     margin-bottom: 8px;
 }
 
+.listas_diferenciais {
+    padding-right: 15%;
+}
+
 .conteudo_diferenciais {
     display: flex;
     gap: 35px;
@@ -256,4 +260,6 @@ nav a:hover {
     object-fit: cover;
 
     border-radius: 20px;
+
+    margin-left: 5%;
 }
