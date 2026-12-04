@@ -285,3 +285,11 @@ nav a:hover {
 .tabela_cursos thead {
     background-color: #04b387;
 }
+
+.tabela_cursos table {
+    border-color: #05224b;
+}
+
+.tabela_cursos tbody {
+    background-color: rgb(207, 230, 250);
+}
