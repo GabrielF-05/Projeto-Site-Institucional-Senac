@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horizon - Escola Técnica</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header e navegação -->
+    <header>
+        <div class="logo_identidade">
+            <img src="images/Ícone de Capelo Branco.png" alt="logo capelo branco" width="100">
+            <div class="logo_texto">
+                <h1>Horizon</h1>
+                <p>Cursos Técnicos Profissionais</p>
+            </div>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html#inicio">Início</a></li>
+                <li><a href="#cursos">Cursos</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#grades">Grades</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+    <!-- Banner -->
+        <section id="inicio" class="banner">
+            <div class="banner_texto">
+                <h2>Alcance o além do horizonte<br>com a <span>educação</span><br><span>profissional</span></h2>
+                <p>
+                    Prepare-se para o mercado de trabalho com cursos técnicos de <br> qualidade,
+                    professores qualificados e com foco na sua carreira.
+                </p>
+
+                <a href="#cursos" class="botão_cursos">Conheça nosos cursos</a>
+            </div>
+        </section>
+
+        <!-- Seção 3 Cursos: -->
+        <section id="cursos" class="cursos">
+            <h2>Nossos Cursos Técnicos</h2>
+
+            <div class="container_cursos">
+
+                <article class="card">
+                    <div class="card_title">
+                        <img src="images/icone-desenvolvimento.png" alt="ícone tag fechada" width="100">
+                        <h3>Técnico em <br> Desenvolvimento <br> de Sistemas</h3>
+                    </div>
+
+                    <p>
+                        Aprenda a desenvolver sistemas, sites e aplicações, utilizando as principais tecnologias do mercado
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="card_title">
+                        <img src="images/icone-administracao.png" alt="ícone gráfico de colunas" width="100">
+                        <h3>Técnico em <br> Administração</h3>
+                    </div>
+                    
+                    <p>
+                        Desenvolva competências em gestão, processos, finanças e rotinas administrativas.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <div class="card_title">
+                        <img src="images/icone-redes.png" alt="ícone conexões de rede" width="100">
+                        <h3>Técnico em <br> Redes de <br> Computadores</h3>
+                    </div>
+
+                    <p>
+                        Atue na instalação, configuração e manunteção de redes, garantindo segurança e conectividade
+                    </p>
+                </article>
+            </div>
+
+        </section>
+        
+        <!-- Listas de  Diferenciais -->
+        <section id="sobre" class="diferenciais">
+            <div class="conteudo_diferenciais">
+                
+                <div class="listas_diferenciais">
+
+                    <div class="beneficios">
+                        <h2>Por que estudar na Horizon?</h2>
+                    
+                        <ul>
+                            <li>Professores qualificados</li>
+                            <li>Laboratórios modernos</li>
+                            <li>Projetos Práticos</li>
+                            <li>Preparação alinhada ao mercado de trabalho</li>
+                            <li>Certificação profissional reconhecido</li>
+                        </ul>
+                    </div>
+
+                    <div class="informacoes">
+                        <h2>Informações do Curso</h2>
+                        <ul>
+                            <li>Cursos com atividades práticas</li>
+                            <li>Material de apoio didático</li>
+                            <li>Projetos durante a formação</li>
+                            <li>Orientação profissional</li>
+                        </ul>
+                    </div>
+
+                </div>
+                
+                <div class="divisor_diferenciais"></div>
+
+                <div class="imagem_diferenciais">
+                    <img src="images/fachada_horizon.jpeg" alt="fachada da Horizon Escola Técnica" width="700">
+                </div>
+            </div>
+        </section>
+
+        <!-- Tabela de Cursos -->
+        <section id="grades" class="tabela_cursos">
+            <h2>Cursos Disponíveis</h2>
+
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Curso Técnico</th>
+                        <th>Duração</th>
+                        <th>Modalidade</th>
+                        <th>Turno</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Desenvolvimento de Sistemas</td>
+                        <td>1.200 horas</td>
+                        <td>Presencial / EAD</td>
+                        <td>Manhã / Noite</td>
+                    </tr>
+
+                    <tr>
+                        <td>Administração</td>
+                        <td>1.000 horas</td>
+                        <td>Presencial</td>
+                        <td>Manhã / Tarde</td>
+                    </tr>
+
+                    <tr>
+                        <td>Rede de Computadores</td>
+                        <td>1.200 horas</td>
+                        <td>Presencial</td>
+                        <td>Manhã / Tarde</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato" class="contato">
+            <h2>Manifeste seu Interesse</h2>
+            
+            <p>Preencha o formulário para solicitar recebimento de informacoes sobre nossos cursos.</p>
+
+            <form action="">
+                <fieldset>
+                    <legend>Preencha os dados para se inscrever no canal de informações:</legend>        
+                    
+                    <div class="form_nome">
+                        <label for="nome">Nome Completo:</label>
+                        <input type="text" name="nome" id="nome" placeholder="Nome completo *" required>
+                    </div>
+
+                    <div class="form_email">
+                        <label for="email">E-mail:</label>
+                        <input type="email" name="email" id="email" placeholder="E-mail *" required>
+                    </div>
+
+                    <div class="form_fone">
+                        <label for="telefone">Telefone:</label>
+                        <input type="tel" name="telefone" id="telefone" placeholder="Telefone *" required>
+                    </div>
+
+                    <div class="form_interesse">
+                        <label for="interesse">Curso de interesse *</label>
+                        <select name="interesse" id="interesse" required>
+                            <option value="" selected disabled>Seleciona uma das opções...</option>
+                            <option value="desenvolvimento">Desenvolvimento de Sistemas</option>
+                            <option value="administracao">Administração</option>
+                            <option value="redes">Redes de Computadores</option>
+                        </select>
+                    </div>
+
+                    <div class="form_mensagem">
+                        <label for="mensagem">Mensagem:</label>
+                        <textarea name="mensagem" id="mensagem" placeholder="Mensagem (opcional)"></textarea>
+                    </div>
+                    
+                    <div>
+                        <button type="submit">Enviar Solicitação</button>
+                    </div>
+
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+
+        <h2>Horizon — Escola Técnica</h2>
+
+        <p>Formando profissionais para além do horizonte.</p>
+
+        <p>Contato: contato@horizonescola.com.br</p>
+
+        <p>Telefone: (34) 3333-3333</p>
+
+        <p>&copy; 2026 Horizon. Todos os direitos reservados.</p>
+
+    </footer>
+</body>
+</html>
