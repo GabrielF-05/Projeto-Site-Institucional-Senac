@@ -174,7 +174,7 @@ nav a:hover {
 }
 
 .diferenciais h2{
-    font-size: 26px;
+    font-size: 28px;
 }
 
 .diferenciais ul {
@@ -235,7 +235,7 @@ nav a:hover {
 }
 
 .listas_diferenciais {
-    padding-right: 15%;
+    flex: 1;
 }
 
 .conteudo_diferenciais {
@@ -260,6 +260,8 @@ nav a:hover {
     object-fit: cover;
 
     border-radius: 20px;
+}
 
-    margin-left: 5%;
+.tabela_cursos h2 {
+    font-size: 28px;
 }
