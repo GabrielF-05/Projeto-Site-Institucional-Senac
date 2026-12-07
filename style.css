@@ -195,15 +195,15 @@ nav a:hover {
 }
 
 .diferenciais li::before {
-  content: "";
-  display: inline-block;
-  width: 20px;         
-  height: 20px;      
-  flex-shrink: 0;           
-  background-image: url("images/check-verde.png");
-  background-size: contain;
-  background-repeat: no-repeat;
-  background-position: center;
+    content: "";
+    display: inline-block;
+    width: 20px;         
+    height: 20px;      
+    flex-shrink: 0;           
+    background-image: url("images/check-verde.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
 }
 
 .beneficios {
@@ -286,14 +286,20 @@ nav a:hover {
     margin-bottom: 8px;
 }
 
-.tabela_cursos thead {
-    background-color: #04b387;
+.tabela_cursos {
+    padding: 60px 8%;
+}
+
+.tabela_cursos h2 {
+    font-size: 28px;
+    align-items: center;
 }
 
 .tabela_cursos table {
-    border-color: #05224b;
+    border-collapse: collapse;
+    background-color: white;
 }
 
-.tabela_cursos tbody {
-    background-color: rgb(207, 230, 250);
+.tabela_cursos thead {
+    background-color: #04b387;
 }
