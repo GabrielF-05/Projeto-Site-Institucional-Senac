@@ -54,13 +54,17 @@ nav ul {
 }
 
 nav a {
+    font-size: 18px;
     color: white;
     text-decoration: none;
     font-weight: bold;
+    transition: color 0.25s ease;
+
 }
 
 nav a:hover {
     color: #00d4ff;
+    transition: color 0.25s ease;
 }
 
 /* Banner */
@@ -107,6 +111,14 @@ nav a:hover {
 
     text-decoration: none;
     margin-top: 30px;
+
+    transition: transform 0.25s ease;
+}
+
+.botão_cursos:hover{
+    transform: scale(1.1);
+    background-color: white;
+    transition: transform 0.25s ease;
 }
 
 /* Cards */
@@ -298,6 +310,7 @@ nav a:hover {
 .tabela_cursos table {
     border-collapse: collapse;
     background-color: white;
+    width: 100%;
 }
 
 .tabela_cursos thead {
