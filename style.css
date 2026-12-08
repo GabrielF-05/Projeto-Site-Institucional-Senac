@@ -279,11 +279,12 @@ nav a:hover {
 }
 
 .tabela_cursos {
-    padding: 10px 8%;
+    padding: 60px 8%;
 }
 
 .tabela_cursos h2 {
     font-size: 28px;
+    align-items: center;
 }
 
 .tabela_cursos h2::after {
@@ -298,13 +299,11 @@ nav a:hover {
     margin-bottom: 8px;
 }
 
-.tabela_cursos {
-    padding: 60px 8%;
-}
+.tabela_wrapper {
+    border-radius: 15px;
+    overflow: hidden;
 
-.tabela_cursos h2 {
-    font-size: 28px;
-    align-items: center;
+    box-shadow: -2px 6px 10px #c0e0ffa6;
 }
 
 .tabela_cursos table {
@@ -314,5 +313,37 @@ nav a:hover {
 }
 
 .tabela_cursos thead {
+    color: white;
+    text-align: center;
     background-color: #04b387;
 }
+
+.tabela_cursos thead tr {
+    transition: background-color 0.5s ease;
+}
+
+.tabela_cursos thead tr:hover {
+    background-color: #049470;
+    transition: background-color 0.5s ease;
+}
+
+.tabela_cursos th, td { 
+    border: 1px solid #d5dce5;
+    padding: 15px;
+    transition: background-color 1.5s ease;
+}
+
+.tabela_cursos td {
+    text-align: left;
+}
+
+.tabela_cursos td:hover {
+    background-color: #c0e0ffa6;
+    transition: background-color 0.5s ease;
+}
+
+/* 
+tbody tr:nth-child(even) {
+    background-color: #edf4fb;   //estética zebrada
+} */
+
