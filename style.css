@@ -343,6 +343,17 @@ nav a:hover {
     transition: background-color 0.5s ease;
 }
 
+.curso_nome {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.curso_nome img {
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
 /* 
 tbody tr:nth-child(even) {
     background-color: #edf4fb;   //estética zebrada
