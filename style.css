@@ -186,7 +186,7 @@ nav a:hover {
 /* Listas de  Diferenciais */
 .diferenciais {
     background-color: white;
-    padding: 10px 8%;
+    padding: 24px 8%;
 }
 
 .diferenciais h2{
@@ -278,6 +278,7 @@ nav a:hover {
     border-radius: 20px;
 }
 
+/* Tabela de Cursos */
 .tabela_cursos {
     padding: 60px 8%;
 }
@@ -346,4 +347,27 @@ nav a:hover {
 tbody tr:nth-child(even) {
     background-color: #edf4fb;   //estética zebrada
 } */
+
+/* Formulário */
+.contato {
+    padding: 10px 8%;
+    background-color: white;
+}
+
+.contato h2 {
+    font-size: 28px;
+    align-items: center;
+}
+
+.contato h2::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 6px;
+
+    background-color: #06d2e0;
+    border-radius: 10px;
+    margin-top: 1px;
+    margin-bottom: 8px;
+}
 
