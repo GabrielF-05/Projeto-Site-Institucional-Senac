@@ -424,3 +424,17 @@ tbody tr:nth-child(even) {
     flex: 1;
 }
 
+form {
+    background-color: #d5dce51f;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.form_interesse label {
+    display: block;
+}
+
+.asterisco {
+    color: red;
+}
+
