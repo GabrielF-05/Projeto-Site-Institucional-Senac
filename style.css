@@ -361,13 +361,14 @@ tbody tr:nth-child(even) {
 
 /* Formulário */
 .contato {
-    padding: 10px 8%;
+    padding: 60px 8%;
     background-color: white;
 }
 
 .contato h2 {
     font-size: 28px;
     align-items: center;
+    margin-bottom: 15px;
 }
 
 .contato h2::after {
@@ -382,3 +383,41 @@ tbody tr:nth-child(even) {
     margin-bottom: 8px;
 }
 
+.contato p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.area_interesses {
+    display: flex;
+    align-items: stretch;    
+    gap: 35px;
+}
+
+.instrucoes {
+    flex: 0 0 30%;  /*  flex-grow: 0;
+                        flex-shrink: 0;
+                        flex-basis: 30%; 
+                    */
+}
+
+.instrucoes_imagem {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.instrucoes_imagem p {
+    margin-bottom: 0;
+}
+
+.divisor_formulario {
+    width: 2px;
+    background-color: #d5dce5;
+
+    flex-shrink: 0;
+}
+
+.formulario {
+    flex: 1;
+}
