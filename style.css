@@ -22,7 +22,9 @@ header {
     justify-content: space-between;
     align-items: center;
 
-    z-index: 1;
+    position: sticky;
+    top: 0;
+    z-index: 100;
 }
 
 .logo_identidade {
@@ -421,3 +423,4 @@ tbody tr:nth-child(even) {
 .formulario {
     flex: 1;
 }
+
