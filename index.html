@@ -184,7 +184,7 @@
                 <div class="instrucoes">
                     <h2>Manifeste seu Interesse</h2>
                     <div class="instrucoes_imagem">
-                        <img src="images/icone-formulario.png" alt="ícone de um formulário" width="75">
+                        <img src="images/icone-formulario.png" alt="ícone de um formulário" width="120">
                         <p>Preencha o formulário para solicitar <br> recebimento de informacoes sobre <br> nossos cursos.</p>
                     </div>
                 </div>
@@ -195,31 +195,58 @@
                     <fieldset>
                         <legend>Preencha os dados para se inscrever no canal de informações:</legend>
                 
-                        <div class="form_nome">
-                            <input type="text" name="nome" id="nome" placeholder="Nome completo *" required>
+                        <div class="form_conteudo">
+
+                            <div class="form_nome">
+                                <input type="text" name="nome" id="nome"
+                                    placeholder=" " required>
+
+                                <span class="placeholder_personalizado">
+                                    Nome completo <span class="asterisco">*</span>
+                                </span>
+                            </div>
+
+                            <div class="form_email">
+                                <input type="email" name="email" id="email"
+                                    placeholder=" " required>
+
+                                <span class="placeholder_personalizado">
+                                    E-mail <span class="asterisco">*</span>
+                                </span>
+                            </div>
+
+                            <div class="form_fone">
+                                <input type="tel" name="telefone" id="telefone"
+                                    placeholder=" " required>
+
+                                <span class="placeholder_personalizado">
+                                    Telefone <span class="asterisco">*</span>
+                                </span>
+                            </div>
+
+                            <div class="form_interesse">
+                                <label for="interesse">Curso de interesse <span class="asterisco">*</span></label>
+                                <select name="interesse" id="interesse" required>
+                                    <option value="" selected disabled>Seleciona uma curso...</option>
+                                    <option value="desenvolvimento">Desenvolvimento de Sistemas</option>
+                                    <option value="administracao">Administração</option>
+                                    <option value="redes">Redes de Computadores</option>
+                                </select>
+                            </div>
+
+                            <div class="form_mensagem">
+                                <textarea name="mensagem" id="mensagem" placeholder="Mensagem (opcional)"></textarea>
+                            </div>
+
+                            <div class="form_envio">
+                                <button type="submit">
+                                    <img src="images/icone-enviar-aviao.png" alt="ícone de envio avião" width="20">
+                                    Enviar Solicitação
+                                </button>
+                            </div>
+
                         </div>
-                        <div class="form_email">
-                            <input type="email" name="email" id="email" placeholder="E-mail *" required>
-                        </div>
-                        <div class="form_fone">
-                            <input type="tel" name="telefone" id="telefone" placeholder="Telefone *" required>
-                        </div>
-                        <div class="form_interesse">
-                            <label for="interesse">Curso de interesse <span class="asterisco">*</span></label>
-                            <select name="interesse" id="interesse" required>
-                                <option value="" selected disabled>Seleciona uma curso...</option>
-                                <option value="desenvolvimento">Desenvolvimento de Sistemas</option>
-                                <option value="administracao">Administração</option>
-                                <option value="redes">Redes de Computadores</option>
-                            </select>
-                        </div>
-                        <div class="form_mensagem">
-                            <textarea name="mensagem" id="mensagem" placeholder="Mensagem (opcional)"></textarea>
-                        </div>
-                
-                        <div>
-                            <button type="submit">Enviar Solicitação</button>
-                        </div>
+
                     </fieldset>
                 </form>
             </div>

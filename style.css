@@ -326,7 +326,7 @@ nav a:hover {
 }
 
 .tabela_cursos thead tr:hover {
-    background-color: #049470;
+    background-color: #048b6a;
     transition: background-color 0.5s ease;
 }
 
@@ -361,16 +361,17 @@ tbody tr:nth-child(even) {
     background-color: #edf4fb;   //estética zebrada
 } */
 
+
 /* Formulário */
 .contato {
-    padding: 60px 8%;
+    padding: 35px 6%;
     background-color: white;
 }
 
 .contato h2 {
     font-size: 28px;
     align-items: center;
-    margin-bottom: 15px;
+    margin-bottom: 30px;
 }
 
 .contato h2::after {
@@ -386,8 +387,9 @@ tbody tr:nth-child(even) {
 }
 
 .contato p {
-    font-size: 18px;
+    font-size: 22px;
     margin-bottom: 25px;
+    flex-wrap: wrap;
 }
 
 .area_interesses {
@@ -397,13 +399,15 @@ tbody tr:nth-child(even) {
 }
 
 .instrucoes {
-    flex: 0 0 30%;  /*  flex-grow: 0;
+    flex: 0 0 38%;  /*  flex-grow: 0;
                         flex-shrink: 0;
                         flex-basis: 30%; 
                     */
 }
 
 .instrucoes_imagem {
+    flex: 1;
+
     display: flex;
     align-items: center;
     gap: 15px;
@@ -425,9 +429,76 @@ tbody tr:nth-child(even) {
 }
 
 form {
-    background-color: #d5dce51f;
-    padding: 30px;
+    background-color: #d5dce534;
+    padding: 0px;
     border-radius: 15px;
+}
+
+form input,
+form select,
+form textarea {
+    width: 100%;
+    
+    padding: 12px;
+    margin-bottom: 5px;
+
+    border: 1px solid #ccd7e3;
+    border-radius: 6px;
+
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+form select {
+    padding: 2px;
+}
+
+form textarea {
+    height: 80px;
+    margin-bottom: 0px;
+}
+
+form button {
+    display: flex;
+
+    background-color: #04b387;
+    color: white;
+
+    padding: 10px 80px;
+    border: none;
+    border-radius: 25px;
+
+    align-items: center;
+    gap: 5px;
+
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+
+    transition: background-color 0.25s ease;
+}
+
+form button:hover {
+    background-color: #048b6a;
+    transition: background-color 0.25s ease;
+}
+
+.form_envio {
+    grid-column: 1 / -1;
+
+    display: flex;
+    justify-content: center;
+}
+
+.form_conteudo {
+    padding: 20px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 16px;
+}
+
+.form_mensagem {
+    grid-column: 1 / -1;
 }
 
 .form_interesse label {
@@ -437,4 +508,33 @@ form {
 .asterisco {
     color: red;
 }
+
+
+/* Placeholder personalizado */
+.form_nome,
+.form_email,
+.form_fone {
+    position: relative;
+}
+
+.placeholder_personalizado {
+    position: absolute;
+    left: 12px;
+    top: 12px;
+
+    color: #808080;
+    pointer-events: none;
+}
+
+/* Esconde o texto ao digitar ou focar */
+.form_nome input:focus + .placeholder_personalizado,
+.form_email input:focus + .placeholder_personalizado,
+.form_fone input:focus + .placeholder_personalizado,
+.form_nome input:not(:placeholder-shown) + .placeholder_personalizado,
+.form_email input:not(:placeholder-shown) + .placeholder_personalizado,
+.form_fone input:not(:placeholder-shown) + .placeholder_personalizado {
+    display: none;
+}
+
+/* Footer */
 
