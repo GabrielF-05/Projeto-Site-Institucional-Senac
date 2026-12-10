@@ -542,28 +542,45 @@ form button:hover {
 
 /* Footer */
 footer {
-    display: flex;
     align-items: center;
-    flex: 1;
-
-    
 
     width: 100%;
-    padding: 15px 8%;
+    padding: 20px 4%;
 
     background-color: #04b387;
 
     height: auto;
 }
 
-.footer_info{
+.footer_container {
     display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 28px;
 }
 
 .divisor_footer {
     width: 2px;
+    align-self: stretch;
     background-color: #d5dce5;
-
-
+    
     flex-shrink: 0;
 }
+
+.footer_email, .footer_fone, .footer_endereço{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    
+    font-size: 1rem;
+}
+
+.copyright {
+    font-size: 1.1rem;
+
+    margin-top: 1vw;
+    text-align: center;
+}
+
+
