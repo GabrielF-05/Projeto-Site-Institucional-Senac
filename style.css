@@ -555,9 +555,8 @@ footer {
 .footer_container {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: space-around;
     flex-wrap: wrap;
-    gap: 28px;
 }
 
 .divisor_footer {
@@ -581,6 +580,40 @@ footer {
 
     margin-top: 1vw;
     text-align: center;
+}
+
+/* ============================== */
+/*         RESPONSIVIDADE         */
+/* ============================== */
+
+/* TABLET */
+@media (max-width: 1024px){
+    header {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+}
+
+/* CELULAR */
+@media (max-width: 768px) {
+    header {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+}    
+
+
+/* CELULAR PEQUENO */
+@media (max-width: 375px) and (max-width: 480px) {
+    header {
+        width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .banner {
+        width: 100%;
+        flex: 1;
+    }
 }
 
 
