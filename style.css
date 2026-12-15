@@ -640,6 +640,36 @@ footer {
     .copyright {
         margin-top: 3vw;
     }
+
+    .listas_diferenciais {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .conteudo_diferenciais {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .divisor_diferenciais {
+        max-width: none;
+        width: 100%;
+        height: 3px;
+
+        background-color: #d5dce5;
+    }
+
+    .diferenciais ul li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    }
+
+    .diferenciais li::before {
+        width: 20px;
+        height: 20px;
+    }
 }
 
 /* CELULAR */
