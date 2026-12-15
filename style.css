@@ -670,6 +670,14 @@ footer {
         width: 20px;
         height: 20px;
     }
+
+    .tabela_wrapper {
+        overflow-x: auto;
+    }
+
+    .tabela_cursos table {
+        min-width: 600px;
+    }
 }
 
 /* CELULAR */
@@ -695,6 +703,76 @@ footer {
         flex-direction: column;
     }
 
+    .tabela_cursos {
+        padding: 40px 5%;
+    }
+    
+    .tabela_cursos h2 {
+        font-size: 24px;
+    }
+
+    .tabela_wrapper{
+        overflow: visible;
+        box-shadow: none;
+        background-color: transparent;
+    }
+
+    .tabela_cursos table {
+        min-width: 100%;
+        background-color: transparent;
+        border: transparent;
+    }
+
+    .tabela_cursos thead {
+        display: none;
+    }
+
+    .tabela_cursos table,
+    .tabela_cursos tbody,
+    .tabela_cursos tr,
+    .tabela_cursos td {
+        display: block;
+        width: 100%;
+    }
+
+    .tabela_cursos tbody tr {
+        background-color: white;
+        border-radius: 15px;
+        padding: 15px;
+        margin-bottom: 16px;
+        box-shadow: -2px 6px 10px #c0e0ffa6;
+    }
+    
+    .tabela_cursos td {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        border: none;
+        border-bottom: 1px solid #edf4fb;
+        padding: 10px 5px;
+        font-size: 14px;
+    }
+
+    .tabela_cursos td:last-child {
+        border-bottom: none;
+        padding-bottom: 0;
+    }
+
+    .tabela_cursos td:first-child {
+        background-color: #04b387;
+        color: white;
+        border-radius: 10px;
+        padding: 12px;
+        margin-bottom: 8px;
+        justify-content: flex-start;
+    }
+
+    .tabela_cursos td[data-label]::before {
+        content: attr(data-label) ":";
+        font-weight: bold;
+        color: #05224b;
+    }
 }    
 
 /* CELULAR PEQUENO */
