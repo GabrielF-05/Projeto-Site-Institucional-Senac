@@ -774,6 +774,15 @@ footer {
         color: #05224b;
     }
 
+    form button {
+        padding: 10px 35px;
+
+        font-size: 16px;
+    }
+
+    .placeholder_personalizado {
+        font-size: 12px;
+    }
 }    
 
 /* CELULAR PEQUENO */
