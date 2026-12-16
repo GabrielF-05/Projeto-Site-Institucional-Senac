@@ -825,6 +825,10 @@ footer {
         display: none;
     }
 
+    .botão_cursos {
+        font-size: 18px;
+    }
+
     .card_title img{
         width: 100%;
         max-width: 50px;
