@@ -773,6 +773,7 @@ footer {
         font-weight: bold;
         color: #05224b;
     }
+
 }    
 
 /* CELULAR PEQUENO */
@@ -845,4 +846,105 @@ footer {
         flex-direction: column;
     }
 
+    form button {
+        padding: 5px 20px;
+
+        font-size: 16px;
+    }
+
+}
+/* Pocket */
+@media (max-width: 280px) {
+    .banner{
+        h2{
+            font-size: 17px;
+        }
+
+        p{
+            font-size: 14px;
+        }
+    }
+
+    .botão_cursos {
+        font-size: 12px;
+    }
+
+    .cursos h2{
+        font-size: 18px
+    }
+
+    .card {
+        padding: 10px;
+    }
+
+    .card_title{
+        align-items: center;
+
+        h3 {
+        font-size: 15px;
+        }
+
+        img {
+            width: 35px;
+        }
+    }
+
+    .card p {
+        font-size: 12px;
+    }
+
+    .listas_diferenciais {
+        h2{
+            font-size: 18px;
+        }
+
+        li {
+            font-size: 13px;
+        }
+    }
+
+    .diferenciais li::before {
+        max-width: 15px;
+    }
+
+    .tabela_cursos h2 {
+        font-size: 18px;
+    }
+
+    .instrucoes_imagem {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .instrucoes {
+        h2{
+            font-size: 18px;
+        }
+
+        p {
+            font-size: 13px;
+        }
+
+        img {
+            width: 75px;
+        }
+    }
+
+    .divisor_formulario {
+        display: none;
+    }
+
+    .logo_texto {
+        font-size: 10px;
+    }
+
+    .footer_email, .footer_endereço, .footer_fone, .copyright {
+        font-size: 10px;
+
+        flex-wrap: wrap;
+
+        img {
+            width: 20px;
+        }
+    }
 }
