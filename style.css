@@ -622,6 +622,14 @@ footer {
     .banner {
         min-height: auto;
         max-height: auto;
+        
+        p{
+            width: 400px;
+
+            br{
+                display: none;
+            }
+        }
     }
 
     .container_cursos {
@@ -696,6 +704,8 @@ footer {
         flex-wrap: wrap;
         font-size: 16px;
         line-height: 1.2;
+
+        width: 350px;
     }
 
     .area_interesses {
